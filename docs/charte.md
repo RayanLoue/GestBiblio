@@ -3,7 +3,7 @@
 | Membre | Pseudo GitHub | Module |
 |--------|---------------|--------|
 <| Fatim | <fatoumatadiabate2489> | Livres |
->
+<| Lamine | <laminezare>| Statistiques |
 
 Tableau Trello : <[text](https://trello.com/b/a48xDmUp/gestbiblio)>
 Point d'équipe : chaque soir
