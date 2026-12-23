@@ -19,7 +19,20 @@ def afficher_menu():
         print(f"{numero}. {nom}")
     print("0. Quitter")
 
+def lancer_menu():
+    while True:
+        afficher_menu()
+        choix = input("Votre choix : ").strip()
+
+        if choix == "0":
+            print("Au revoir !")
+            break
+
+        if choix.isdigit() and 1 <= int(choix) <= len(MENUS):
+            MENUS[int(choix) - 1][1]()
+        else:
+            print("Choix invalide.")
 
 if __name__ == "__main__":
-    afficher_menu()
+    lancer_menu()
 
