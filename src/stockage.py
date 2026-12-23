@@ -15,3 +15,8 @@ def charger(nom):
         return []
     with open(chemin(nom), encoding="utf-8") as fichier:
         return json.load(fichier)
+
+def sauvegarder(nom, liste):
+    os.makedirs(DOSSIER, exist_ok=True)
+    with open(chemin(nom), "w", encoding="utf-8") as fichier:
+        json.dump(liste, fichier, ensure_ascii=False, indent=2)
