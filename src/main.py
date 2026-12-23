@@ -33,6 +33,15 @@ def lancer_menu():
         else:
             print("Choix invalide.")
 
+def lancer():
+    while True:
+        afficher_menu()
+        choix = input("Votre choix : ").strip()
+        if choix == "0":
+            print("Au revoir !")
+            break
+        MENUS[int(choix) - 1][1]()
+
 if __name__ == "__main__":
-    lancer_menu()
+    afficher_menu()
 
