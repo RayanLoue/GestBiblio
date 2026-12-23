@@ -5,10 +5,12 @@
 | Fatim | fatoumatadiabate2489| Livres |
 | Lamine | laminezare| Statistiques |
 | Steve | RayanLoue | Membres |
+| Tariq | M-houd | Emprunts |
 
+Tableau Trello : https://trello.com/b/a48xDmUp/gestbiblio
 
-Tableau Trello : <[text](https://trello.com/b/a48xDmUp/gestbiblio)>
-Point d'équipe : chaque soir
+Point d'équipe : chaque soir, Ouagadougou
+
 Délai maximum pour relire une PR : 3 heures
 
 Nos engagements :
