@@ -2,7 +2,8 @@
 
 | Membre | Pseudo GitHub | Module |
 |--------|---------------|--------|
-<!-- membres -->
+<| Fatim | <fatoumatadiabate2489> | Livres |
+>
 
 Tableau Trello : <[text](https://trello.com/b/a48xDmUp/gestbiblio)>
 Point d'équipe : chaque soir
