@@ -21,3 +21,12 @@ class TestInscription(Base):
     def test_inscrire(self):
         membre = membres.inscrire_membre("Awa", "70000000")
         self.assertEqual(membres.trouver_membre(membre["id"])["nom"], "Awa")
+        
+class TestModification(Base):
+    def test_modifier_et_desinscrire(self):
+        membre = membres.inscrire_membre("Awa", "70000000")
+        membres.modifier_membre(membre["id"], contact="71111111")
+        self.assertEqual(membres.trouver_membre(membre["id"])["contact"], "71111111")
+        self.assertTrue(membres.desinscrire_membre(membre["id"]))
+        self.assertIsNone(membres.trouver_membre(membre["id"]))
+
