@@ -41,3 +41,13 @@ def emprunter_livre(id_livre, id_membre, aujourdhui=None):
     emprunts.append(emprunt)
     stockage.sauvegarder("emprunts", emprunts)
     return emprunt
+
+def rendre_livre(id_emprunt, aujourdhui=None):
+    aujourdhui = aujourdhui or date.today()
+    emprunts = stockage.charger("emprunts")
+    for emprunt in emprunts:
+        if emprunt["id"] == id_emprunt:
+            emprunt["date_retour"] = aujourdhui.isoformat()
+            stockage.sauvegarder("emprunts", emprunts)
+            return emprunt
+    raise ValueError("Emprunt inconnu.")
