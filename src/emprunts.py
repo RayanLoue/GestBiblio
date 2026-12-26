@@ -53,3 +53,6 @@ def rendre_livre(id_emprunt, aujourdhui=None):
             stockage.sauvegarder("emprunts", emprunts)
             return emprunt
     raise ValueError("Emprunt inconnu.")
+
+def emprunts_en_cours():
+    return [e for e in stockage.charger("emprunts") if e["date_retour"] is None]
