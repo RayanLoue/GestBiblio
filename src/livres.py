@@ -23,3 +23,24 @@ def trouver_livre(id_livre):
         if livre["id"] == id_livre:
             return livre
     return None
+
+def modifier_livre(id_livre, titre=None, auteur=None, exemplaires=None):
+    livres = lister_livres()
+    for livre in livres:
+        if livre["id"] == id_livre:
+            if titre:
+                livre["titre"] = titre
+            if auteur:
+                livre["auteur"] = auteur
+            if exemplaires is not None:
+                livre["exemplaires"] = exemplaires
+            stockage.sauvegarder("livres", livres)
+            return True
+    return False
+
+
+def supprimer_livre(id_livre):
+    livres = lister_livres()
+    restants = [livre for livre in livres if livre["id"] != id_livre]
+    stockage.sauvegarder("livres", restants)
+    return len(restants) < len(livres)
