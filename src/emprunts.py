@@ -47,38 +47,9 @@ def rendre_livre(id_emprunt, aujourdhui=None):
     emprunts = stockage.charger("emprunts")
     for emprunt in emprunts:
         if emprunt["id"] == id_emprunt:
+            if emprunt["date_retour"] is not None:
+                raise ValueError("Ce livre est déjà rendu.")
             emprunt["date_retour"] = aujourdhui.isoformat()
             stockage.sauvegarder("emprunts", emprunts)
             return emprunt
     raise ValueError("Emprunt inconnu.")
-
-            if emprunt["date_retour"] is not None:
-                raise ValueError("Ce livre est déjà rendu.")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
