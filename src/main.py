@@ -7,6 +7,7 @@ TITRE = "=== GestBiblio - Menu principal ==="
 import stats
 import livres
 import membres
+import emprunts
 # fin des imports
 
 MENUS = [
@@ -14,6 +15,7 @@ MENUS = [
     ("Statistiques", stats.menu_stats),
     ("Livres", livres.menu_livres),
     ("Membres", membres.menu_membres),
+    ("Emprunts", emprunts.menu_emprunts),
     # fin des menus
 ]
 
