@@ -51,3 +51,34 @@ def rendre_livre(id_emprunt, aujourdhui=None):
             stockage.sauvegarder("emprunts", emprunts)
             return emprunt
     raise ValueError("Emprunt inconnu.")
+
+            if emprunt["date_retour"] is not None:
+                raise ValueError("Ce livre est déjà rendu.")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
