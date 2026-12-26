@@ -30,3 +30,9 @@ def modifier_membre(id_membre, nom=None, contact=None):
             stockage.sauvegarder("membres", membres)
             return True
     return False
+
+def desinscrire_membre(id_membre):
+    membres = lister_membres()
+    restants = [m for m in membres if m["id"] != id_membre]
+    stockage.sauvegarder("membres", restants)
+    return len(restants) < len(membres)
