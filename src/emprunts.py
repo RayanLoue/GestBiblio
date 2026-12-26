@@ -56,3 +56,8 @@ def rendre_livre(id_emprunt, aujourdhui=None):
 
 def emprunts_en_cours():
     return [e for e in stockage.charger("emprunts") if e["date_retour"] is None]
+
+def emprunts_en_retard(aujourdhui=None):
+    aujourdhui = aujourdhui or date.today()
+    return [e for e in emprunts_en_cours()
+            if date.fromisoformat(e["date_retour_prevue"]) < aujourdhui]
