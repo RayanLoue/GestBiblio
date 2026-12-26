@@ -5,11 +5,14 @@ TITRE = "=== GestBiblio ==="
 # Imports des modules
 # (chacun ajoute le sien au-dessus de la ligne « fin »)
 import livres
+import membres
 # fin des imports
 
 MENUS = [
     # (chacun ajoute son menu au-dessus de la ligne « fin »)
     ("Livres", livres.menu_livres),
+    ("Membres", membres.menu_membres),
+
     # fin des menus
 ]
 
