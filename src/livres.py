@@ -44,3 +44,8 @@ def supprimer_livre(id_livre):
     restants = [livre for livre in livres if livre["id"] != id_livre]
     stockage.sauvegarder("livres", restants)
     return len(restants) < len(livres)
+
+def rechercher_livres(texte):
+    texte = texte.lower()
+    return [livre for livre in lister_livres()
+            if texte in livre["titre"].lower() or texte in livre["auteur"].lower()]
