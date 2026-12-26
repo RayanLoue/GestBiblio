@@ -1,13 +1,15 @@
 """Menu principal de GestBiblio."""
 
-TITRE = "=== GestBiblio ==="
+TITRE = "=== GestBiblio - Menu principal ==="
 
 # Imports des modules
 # (chacun ajoute le sien au-dessus de la ligne « fin »)
+import stats
 # fin des imports
 
 MENUS = [
     # (chacun ajoute son menu au-dessus de la ligne « fin »)
+    ("Statistiques", stats.menu_stats),
     # fin des menus
 ]
 

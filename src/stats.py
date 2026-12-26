@@ -42,3 +42,15 @@ def taux_occupation():
     )
 
     return round(100 * sortis / total, 1)
+def menu_stats():
+    print("\nLivres les plus empruntés :")
+
+    for titre, total in livres_plus_empruntes():
+        print(f"  {titre} : {total}")
+
+    print("Membres les plus actifs :")
+
+    for nom, total in membres_plus_actifs():
+        print(f"  {nom} : {total}")
+
+    print("Taux d'occupation :", taux_occupation(), "%")
