@@ -26,3 +26,13 @@ class TestAjout(Base):
         livre = livres.ajouter_livre("Titre", "Auteur", 1)
         livres.modifier_livre(livre["id"], titre="Nouveau")
         self.assertEqual(livres.trouver_livre(livre["id"])["titre"], "Nouveau")
+
+class TestRecherche(Base):
+    def test_rechercher(self):
+        livres.ajouter_livre("L'Enfant noir", "Camara Laye", 1)
+        self.assertEqual(len(livres.rechercher_livres("camara")), 1)
+
+    def test_supprimer(self):
+        livre = livres.ajouter_livre("Titre", "Auteur", 1)
+        self.assertTrue(livres.supprimer_livre(livre["id"]))
+        self.assertEqual(livres.lister_livres(), [])
