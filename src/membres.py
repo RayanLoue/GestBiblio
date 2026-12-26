@@ -19,3 +19,14 @@ def trouver_membre(id_membre):
             return membre
     return None
 
+def modifier_membre(id_membre, nom=None, contact=None):
+    membres = lister_membres()
+    for membre in membres:
+        if membre["id"] == id_membre:
+            if nom:
+                membre["nom"] = nom
+            if contact:
+                membre["contact"] = contact
+            stockage.sauvegarder("membres", membres)
+            return True
+    return False
