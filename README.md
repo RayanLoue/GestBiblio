@@ -10,3 +10,8 @@ Il faut Python 3.8 ou plus. Aucune bibliothèque à installer.
 ## Tests
     python -m unittest discover -s tests
 
+## Tableau Trello
+https://trello.com/b/a48xDmUp/gestbiblio
+
+## Répartition des modules
+- Livres (Fatim) : ajouter, modifier, supprimer, lister, rechercher.
