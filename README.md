@@ -17,3 +17,4 @@ https://trello.com/b/a48xDmUp/gestbiblio
 - Livres (Fatim) : ajouter, modifier, supprimer, lister, rechercher.
 
 - Membres (Steve) : inscrire, modifier, désinscrire, lister.
+- Statistiques (Lamine) : classements et taux d'occupation.
