@@ -41,6 +41,38 @@ def emprunter_livre(id_livre, id_membre, aujourdhui=None):
     emprunts.append(emprunt)
     stockage.sauvegarder("emprunts", emprunts)
     return emprunt
+def rendre_livre(id_emprunt, aujourdhui=None):
+    aujourdhui = aujourdhui or date.today()
+
+    emprunts = stockage.charger("emprunts")
+
+    for emprunt in emprunts:
+        if emprunt["id"] == id_emprunt:
+
+            if emprunt["date_retour"] is not None:
+                raise ValueError("Ce livre a déjà été rendu.")
+
+            emprunt["date_retour"] = aujourdhui.isoformat()
+
+            stockage.sauvegarder("emprunts", emprunts)
+
+            return emprunt
+
+    raise ValueError("Emprunt introuvable.")
+def emprunts_en_retard(aujourdhui=None):
+    aujourdhui = aujourdhui or date.today()
+
+    emprunts = stockage.charger("emprunts")
+
+    retards = []
+
+    for emprunt in emprunts:
+        date_prevue = date.fromisoformat(emprunt["date_retour_prevue"])
+
+        if emprunt["date_retour"] is None and date_prevue < aujourdhui:
+            retards.append(emprunt)
+
+    return retards
 
 def rendre_livre(id_emprunt, aujourdhui=None):
     aujourdhui = aujourdhui or date.today()
