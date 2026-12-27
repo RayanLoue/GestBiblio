@@ -32,6 +32,9 @@ def modifier_membre(id_membre, nom=None, contact=None):
     return False
 
 def desinscrire_membre(id_membre):
+    for e in stockage.charger('emprunts'):
+        if e['membre_id'] == id_membre and e['date_retour'] is None:
+            return False
     membres = lister_membres()
     restants = [m for m in membres if m["id"] != id_membre]
     stockage.sauvegarder("membres", restants)
