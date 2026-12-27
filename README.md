@@ -1,2 +1,12 @@
 # GestBiblio
 Application en ligne de commande pour gérer la bibliothèque de l'école.
+
+## Installation
+Il faut Python 3.8 ou plus. Aucune bibliothèque à installer.
+
+## Utilisation
+    python main.py
+
+## Tests
+    python -m unittest discover -s tests
+
