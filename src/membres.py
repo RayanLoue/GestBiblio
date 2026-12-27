@@ -6,7 +6,11 @@ def inscrire_membre(nom, contact):
     if not nom.strip():
         print("Le nom est obligatoire.")
         return None
-    membres
+    membres = stockage.charger('membres')
+    membre = {'id': stockage.prochain_id(membres, 'M'), 'nom': nom, 'contact': contact}
+    membres.append(membre)
+    stockage.sauvegarder('membres', membres)
+    return membre
 
 
 def lister_membres():
