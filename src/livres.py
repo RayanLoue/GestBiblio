@@ -76,3 +76,8 @@ def menu_livres():
         afficher(rechercher_livres(input("Titre ou auteur : ")))
     else:
         print("Choix invalide.")
+
+    for e in stockage.charger("emprunts"):
+        if e["livre_id"] == id_livre and e["date_retour"] is None:
+            return False
+
