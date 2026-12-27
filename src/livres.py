@@ -40,6 +40,9 @@ def modifier_livre(id_livre, titre=None, auteur=None, exemplaires=None):
 
 
 def supprimer_livre(id_livre):
+    for e in stockage.charger('emprunts'):
+        if e['livre_id'] == id_livre and e['date_retour'] is None:
+            return False
     livres = lister_livres()
     restants = [livre for livre in livres if livre["id"] != id_livre]
     stockage.sauvegarder("livres", restants)
