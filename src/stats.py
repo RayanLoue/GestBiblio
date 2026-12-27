@@ -16,7 +16,7 @@ def _classer(cle, fichier, champ, n):
     }
 
     return [
-        (noms.get(identifiant, identifiant), total)
+        (noms.get(identifiant, identifiant + ' (supprimé)'), total)
         for identifiant, total in compte.most_common(n)
     ]
 
