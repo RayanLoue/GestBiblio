@@ -106,10 +106,13 @@ def menu_emprunts():
     choix = input("Choix : ").strip()
     try:
         if choix == "1":
-            emprunt = emprunter_livre(input("Id du livre : "), input("Id du membre : "))
+            emprunt = emprunter_livre(input("Id du livre : ").strip().upper(),
+                                      input("Id du membre : ").strip().upper())
+
             print("Emprunt", emprunt["id"], "à rendre le", emprunt["date_retour_prevue"])
         elif choix == "2":
-            rendre_livre(input("Id de l'emprunt : "))
+            rendre_livre(input("Id de l'emprunt : ").strip().upper())
+
             print("Livre rendu.")
         elif choix == "3":
             afficher(emprunts_en_cours())
