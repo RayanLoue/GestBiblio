@@ -7,7 +7,7 @@
 | Steve | RayanLoue | Membres |
 | Tariq | M-houd | Emprunts |
 
-Tableau Trello : <[text](https://trello.com/b/a48xDmUp/gestbiblio)>
+Tableau Trello : https://trello.com/b/a48xDmUp/gestbiblio
 Point d'équipe : chaque soir
 Délai maximum pour relire une PR : 3 heures
 
@@ -16,3 +16,6 @@ Nos engagements :
 - Je préviens l'équipe si je ne peux pas tenir une tâche.
 - Je relis les PR des autres avec soin.
 - Je ne fusionne pas de code qui casse main.
+
+## Question libre
+Notre plus grande difficulté a été de garder main fonctionnel : une fusion a effacé des lignes et cassé des tests. Nous avons corrigé le code et décidé de tester avant de fusionner.
