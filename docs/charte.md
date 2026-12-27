@@ -1,4 +1,6 @@
-<img width="1292" height="631" alt="image" src="https://github.com/user-attachments/assets/c7ccddaa-e162-4623-9d1c-e1833ea5ba58" /># Charte de l'équipe GestBiblio
+# Charte de l'équipe GestBiblio
+<img width="1300" height="974" alt="charte_GestBiblio" src="https://github.com/user-attachments/assets/c7ffae0a-151f-4cd8-bffc-df8057556768" />
+
 
 | Membre | Pseudo GitHub | Module |
 |--------|---------------|--------|
