@@ -42,3 +42,39 @@ class TestRetour(Base):
             emprunts.exemplaires_disponibles(livre["id"]),
             1
         )
+class TestRefus(Base):
+    def test_retard(self):
+        livre = livres.ajouter_livre("Titre", "Auteur", 1)
+        membre = membres.inscrire_membre("Awa", "70000000")
+
+        emprunts.emprunter_livre(
+            livre["id"],
+            membre["id"],
+            date(2026, 1, 1)
+        )
+
+        self.assertEqual(
+            len(emprunts.emprunts_en_retard(date(2026, 2, 1))),
+            1
+        )
+
+        with self.assertRaises(ValueError):
+            emprunts.emprunter_livre(
+                livre["id"],
+                membre["id"]
+            )
+    def test_limite_de_trois(self):
+        livre = livres.ajouter_livre("Titre", "Auteur", 10)
+        membre = membres.inscrire_membre("Awa", "70000000")
+
+        for _ in range(3):
+            emprunts.emprunter_livre(
+                livre["id"],
+                membre["id"]
+            )
+
+        with self.assertRaises(ValueError):
+            emprunts.emprunter_livre(
+                livre["id"],
+                membre["id"]
+            )

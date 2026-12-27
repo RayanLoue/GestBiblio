@@ -59,3 +59,17 @@ def rendre_livre(id_emprunt, aujourdhui=None):
             return emprunt
 
     raise ValueError("Emprunt introuvable.")
+def emprunts_en_retard(aujourdhui=None):
+    aujourdhui = aujourdhui or date.today()
+
+    emprunts = stockage.charger("emprunts")
+
+    retards = []
+
+    for emprunt in emprunts:
+        date_prevue = date.fromisoformat(emprunt["date_retour_prevue"])
+
+        if emprunt["date_retour"] is None and date_prevue < aujourdhui:
+            retards.append(emprunt)
+
+    return retards
