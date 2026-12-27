@@ -8,9 +8,6 @@ import livres
 import membres
 import emprunts
 import stats
-import livres
-import membres
-import emprunts
 # fin des imports
 
 MENUS = [
@@ -19,9 +16,6 @@ MENUS = [
     ("Membres", membres.menu_membres),
     ("Emprunts", emprunts.menu_emprunts),
     ("Statistiques", stats.menu_stats),
-    ("Livres", livres.menu_livres),
-    ("Membres", membres.menu_membres),
-    ("Emprunts", emprunts.menu_emprunts),
     # fin des menus
 ]
 
@@ -45,14 +39,6 @@ def lancer():
             print("Au revoir !")
             break
 
-        if choix.isdigit() and 1 <= int(choix) <= len(MENUS):
-            MENUS[int(choix) - 1][1]()
-        else:
-            print("Choix invalide.")
-
-
-if __name__ == "__main__":
-    lancer()
         if choix.isdigit() and 1 <= int(choix) <= len(MENUS):
             MENUS[int(choix) - 1][1]()
         else:
