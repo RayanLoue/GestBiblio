@@ -197,6 +197,8 @@ Chaque membre est responsable du développement, des tests et de la vérificatio
 
 **Tableau Trello :** https://trello.com/b/a48xDmUp/gestbiblio
 
+**Version finale :** [v1.0](https://github.com/RayanLoue/GestBiblio/releases/tag/v1.0)
+
 ## 11. Améliorations possibles
 
 Plusieurs évolutions pourront être envisagées :
