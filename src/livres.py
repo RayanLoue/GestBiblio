@@ -99,7 +99,7 @@ def menu_livres():
         auteur = input("Auteur : ").strip()
         nombre = input("Exemplaires : ").strip()
 
-        if not titre or not nombre.isdigit():
+        if not titre or not auteur or not nombre.isdigit() or int(nombre) <= 0:
             print("Titre obligatoire et nombre positif.")
         else:
             livre = ajouter_livre(titre, auteur, int(nombre))
