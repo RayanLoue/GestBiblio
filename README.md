@@ -190,10 +190,12 @@ Le projet est réalisé par une équipe de quatre étudiants.
 |---|---|---|
 | Fatim | Gestion des livres | Développement de `livres.py` et tests Membres |
 | Steve | Gestion des membres | Développement de `membres.py` et tests livres|
-| Lamine | Gestion des emprunts | Développement de `emprunts.py`et tests empruns et participation à l'organisation du stockag JSON |
-| Tariq | Statistiques | Développement de `stats.py` |
+| Lamine | Statistiques | Développement de `stats.py` et tests des emprunts |
+| Tariq | Gestion des emprunts | Développement de `emprunts.py` et tests des statistiques |
 
 Chaque membre est responsable du développement, des tests et de la vérification de son module. L'intégration est réalisée collectivement afin d'assurer la cohérence de l'application.
+
+**Tableau Trello :** https://trello.com/b/a48xDmUp/gestbiblio
 
 ## 11. Améliorations possibles
 
