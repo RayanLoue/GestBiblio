@@ -27,3 +27,6 @@ desktop.ini
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Données locales
+data/*.json
